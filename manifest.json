@@ -1,0 +1,130 @@
+{
+  "project": "FJORD / 冷藏层次",
+  "version": "1.0",
+  "category": "Commercial / product motion",
+  "brief": "冰箱零件逐层散开再合拢",
+  "application": "Blender 5.3.1",
+  "engine": "Cycles CPU",
+  "scene": "FJORD    |    01    Cold Layers",
+  "shot": "S01",
+  "shots": 1,
+  "duration_seconds": 10,
+  "frame_count": 300,
+  "first": 1,
+  "last": 300,
+  "fps": 30,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "image_sequence": "04_render/S01/Fjord_%04d.png",
+  "image_format": "PNG RGB 16-bit",
+  "sampling": {
+    "max_samples": 20,
+    "adaptive_min": 6,
+    "threshold": 0.044,
+    "seed": 5728,
+    "denoise": "OpenImageDenoise",
+    "motion_shutter": 0.42
+  },
+  "color": {
+    "view": "AgX",
+    "look": "AgX - Medium High Contrast",
+    "exposure": -0.24
+  },
+  "meters_per_BU": 0.42,
+  "bones": 12,
+  "baked_channels": 31,
+  "simulation": "No simulation. Rigid bone parenting, baked animation with handles at 0 and 301.",
+  "external_assets": "No textures, HDRIs, libraries, fonts or third-party plugins needed by the shot.",
+  "edit": "Blender VSE with relative references to 300 PNGs and two stereo WAVs. FFmpeg encoder conform provided in 05_edit/export_master.py.",
+  "external_post": [
+    "FFmpeg for encoding and PCM mix assembly via Python"
+  ],
+  "rights": {
+    "parties": "Identified by the commission record",
+    "purpose": "Commercial product animation and editable project",
+    "review": "Review and test renders permitted for the commissioning parties and reviewers",
+    "transfer": "Per platform terms upon bounty payment, within transferable rights",
+    "provenance": "02_assets/Source_and_rights.md",
+    "BOM": "02_assets/BOM.csv",
+    "annex": "02_assets/Annex.md",
+    "public_license": false,
+    "AI": "OpenAI Codex and OpenAI Sound"
+  },
+  "outputs": {
+    "source": {
+      "file": "01_project/5728.blend",
+      "bytes": 331227,
+      "sha256": "1ef57fd85c7c687c256721f9c2c0f4eaef6f2064c941ddc77e28ae2812afb384"
+    },
+    "cache": {
+      "file": "03_cache/Fjord_Baked.blend",
+      "bytes": 413121,
+      "sha256": "17ee801876bd270989082f9a526365ad404e4e72f9dc99cb97f7ade515964c43"
+    },
+    "edit": {
+      "file": "05_edit/Fjord_Edit.blend",
+      "bytes": 91924,
+      "sha256": "fa5233968acf15f30a2d680ec8ba4bf159ad7ffaf5297490c952ac63e2b0fd39"
+    },
+    "music": {
+      "file": "06_audio/01_Pulse.wav",
+      "bytes": 1920044,
+      "sha256": "6c06be81e93c5add4ced8b391d6511d8695da4b3be93252cc946e65180f70612"
+    },
+    "effects": {
+      "file": "06_audio/02_Assembly.wav",
+      "bytes": 1920044,
+      "sha256": "e83c41231c9d7e397d553bab0bf6e397374fb1874fbd2fb0258bdf4573f9328e"
+    },
+    "master": {
+      "file": "07_output/Fjord_1080p30.mp4",
+      "bytes": 14211333,
+      "sha256": "0e875324668c8186470124eb25a182c3bb7d7818a99f9051c79b2ee98c692cd5"
+    },
+    "preview": {
+      "file": "08_preview/S01/Fjord_720p30.mp4",
+      "bytes": 2581457,
+      "sha256": "642dd950b9e85e7f0ac04f824d191498eb547645ca85eb000e43fad8528a54a5"
+    },
+    "contact": {
+      "file": "08_preview/S01/Contact.jpg",
+      "bytes": 261337,
+      "sha256": "cc06c1ee03dc08db7da20e4677dd9a55ae081ba42e96e98c00c281db80bc0ee6"
+    },
+    "comparison": {
+      "file": "08_preview/S01/Match.jpg",
+      "bytes": 827224,
+      "sha256": "13a4646de2be5406c6537c3846f371985ef144cfa9dc88d85eda844e63f93f40"
+    },
+    "story": {
+      "file": "08_preview/Fjord.jpg",
+      "bytes": 847639,
+      "sha256": "0bbebaeb7e322528ea95fa2f6213276569ee1a31da999a8432819563b8000b8a"
+    },
+    "shotlist": {
+      "file": "shotlist.csv",
+      "bytes": 461,
+      "sha256": "298fbeff70fa407b2866e8440ae61e48bb9707aa2c432a605795bc6f4cedaa22"
+    },
+    "contract": {
+      "file": "02_assets/Annex.md",
+      "bytes": 2476,
+      "sha256": "bccaf3fe18fb0286dcc4bc49737c08f13d2eddcdf0da51c6cfe5f90e0e09536f"
+    }
+  },
+  "work_index": {
+    "file": "02_assets/Work.csv",
+    "bytes": 33657,
+    "sha256": "9d19dc81d59debc4209fefb246a10709d1b6d844ec405e4a1d49df58c1ffd78e"
+  },
+  "package_files": 332,
+  "file_ledger": "02_assets/Files.csv",
+  "tests": [
+    "08_preview/checks/verify_files.py",
+    "08_preview/checks/check_motion.py",
+    "08_preview/checks/check_edit.py",
+    "08_preview/checks/results.md"
+  ]
+}

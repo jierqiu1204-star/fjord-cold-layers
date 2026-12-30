@@ -1,0 +1,62 @@
+{
+  "metric": "8-bit RGB absolute channel differences from original 16-bit PNG, measured after 8-bit conversion",
+  "match": "Independent Cycles render of the baked scene, at relocated path",
+  "conform": "Blender VSE image output",
+  "movie": "Decoded H.264 frame",
+  "results": [
+    {
+      "frame": 1,
+      "match": {
+        "mean": 0.02634,
+        "p99": 1.0,
+        "max": 14
+      },
+      "conform": {
+        "mean": 0.000127,
+        "p99": 0.0,
+        "max": 1
+      },
+      "movie": {
+        "mean": 0.883338,
+        "p99": 5.0,
+        "max": 27
+      }
+    },
+    {
+      "frame": 150,
+      "match": {
+        "mean": 0.035003,
+        "p99": 1.0,
+        "max": 39
+      },
+      "conform": {
+        "mean": 0.000693,
+        "p99": 0.0,
+        "max": 1
+      },
+      "movie": {
+        "mean": 0.982722,
+        "p99": 7.0,
+        "max": 42
+      }
+    },
+    {
+      "frame": 300,
+      "match": {
+        "mean": 0.006527,
+        "p99": 0.0,
+        "max": 40
+      },
+      "conform": {
+        "mean": 0.000675,
+        "p99": 0.0,
+        "max": 1
+      },
+      "movie": {
+        "mean": 0.824048,
+        "p99": 4.0,
+        "max": 61
+      }
+    }
+  ]
+}

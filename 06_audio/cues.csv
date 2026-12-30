@@ -1,0 +1,24 @@
+frame,seconds,spot,pan_L-1_R+1
+31,1.0000,Button release,0.18
+43,1.4000,Handle slide,0.17
+59,1.9333,Gasket lets go,-0.03
+73,2.4000,Guide bearing,-0.15
+83,2.7333,Cover lifts,0.14
+96,3.1667,Door carriage,-0.45
+112,3.7000,Coil isolator,0.57
+121,4.0000,Door travel stop,-0.58
+130,4.3000,Shelf lock,-0.08
+143,4.7333,Copper pipe stop,0.62
+150,4.9667,Glass rail,-0.29
+161,5.3333,Drawer stop,-0.26
+177,5.8667,Return air,-0.12
+192,6.3667,Crisper slide,-0.29
+202,6.7000,Latch back,0.44
+209,6.9333,Crisper in,0.07
+221,7.3333,Shelves in,0.09
+236,7.8333,Condenser bed,0.33
+247,8.2000,Top plate registers,-0.12
+260,8.6333,Door return,-0.14
+267,8.8667,Seal impact,0.02
+268,8.9000,Magnet,0.0
+286,9.5000,Detent,0.13

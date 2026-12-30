@@ -1,0 +1,72 @@
+{
+  "master": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 1920,
+        "height": 1080,
+        "pix_fmt": "yuv420p",
+        "color_space": "bt709",
+        "color_transfer": "iec61966-2-1",
+        "color_primaries": "bt709",
+        "r_frame_rate": "30/1",
+        "avg_frame_rate": "30/1",
+        "start_time": "0.000000",
+        "duration": "10.000000",
+        "nb_frames": "300"
+      },
+      {
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "channels": 2,
+        "r_frame_rate": "0/0",
+        "avg_frame_rate": "0/0",
+        "start_time": "0.000000",
+        "duration": "10.000000",
+        "nb_frames": "470"
+      }
+    ],
+    "format": {
+      "duration": "10.000000",
+      "size": "14211333",
+      "bit_rate": "11369066"
+    }
+  },
+  "preview": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 1280,
+        "height": 720,
+        "pix_fmt": "yuv420p",
+        "color_space": "bt709",
+        "color_transfer": "iec61966-2-1",
+        "color_primaries": "bt709",
+        "r_frame_rate": "30/1",
+        "avg_frame_rate": "30/1",
+        "start_time": "0.000000",
+        "duration": "10.000000",
+        "nb_frames": "300"
+      },
+      {
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "channels": 2,
+        "r_frame_rate": "0/0",
+        "avg_frame_rate": "0/0",
+        "start_time": "0.000000",
+        "duration": "10.000000",
+        "nb_frames": "470"
+      }
+    ],
+    "format": {
+      "duration": "10.000000",
+      "size": "2581457",
+      "bit_rate": "2065165"
+    }
+  }
+}

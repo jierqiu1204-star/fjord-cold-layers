@@ -1,0 +1,2 @@
+﻿作品,类别,标的,版本,拍摄,时长,分辨率,帧率,渲染器,采样,色彩管理,图序,后期,外链和缓存,参与和权利
+冷藏层次 FJORD,商业广告,单门冰箱分解与回装,Blender 5.3.1,一镜到底 S01,10.000 秒,1920x1080,30 fps,Cycles CPU,20 上限，自适应最少 6，阈值 0.044,AgX / Medium High Contrast / -0.24 EV,//../04_render/S01/Fjord_####.png,Blender VSE，FFmpeg 编码和声音合并，附导出脚本,内置模型材质，刚性骨骼动画，另附烘焙副本，无外部仿真,Source_and_rights.md / Annex.md

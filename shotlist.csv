@@ -1,0 +1,2 @@
+﻿shot,scene,camera,in_frame,middle_frame,out_frame,frame_count,fps,seconds,size,image_format,source,baked,sequence,edit,output,notes
+S01,FJORD    |    01    Cold Layers,Camera   |   01,1,150,300,300,30,10.000,1920x1080,PNG RGB 16-bit,01_project/5728.blend,03_cache/Fjord_Baked.blend,04_render/S01/Fjord_%04d.png,05_edit/Fjord_Edit.blend,07_output/Fjord_1080p30.mp4,"Single take. Pull, release, cover lift, rack and crisper, exploded pose, return and seal."

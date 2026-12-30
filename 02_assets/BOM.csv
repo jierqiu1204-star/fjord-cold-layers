@@ -1,0 +1,11 @@
+﻿编号,内容,用途与来源,外部依赖,权利与署名说明,证据或条款
+01,工业造型、雪晶与温度面板,为本件建模，未引入库存资产,无,按交付附件，无外部素材署名,Work.csv
+02,着色、摄影、灯具、骨骼及运动,本件在 Blender 内构建，节点和曲线均保留,Blender 5.3.1,按交付附件,https://www.blender.org/about/license/
+03,音轨 01_Pulse.wav,OpenAI Sound 生成本件器乐并做剪辑混音,已附 WAV,披露辅助生成，提交可处分权利,Source_and_rights.md
+04,音轨 02_Assembly.wav,OpenAI Sound 生成本件机械声，逐事件重新对点,已附 WAV,未用第三方音效库、语音或音乐采样,https://openai.com/policies/terms-of-use/
+05,声音工具条款,仅器乐与物件声音,无语音授权项,不转交生成服务或其账号,https://openai.com/policies/service-terms/
+06,辅助编程与复核脚本,使用 OpenAI Codex 编写及检查,脚本随包,已披露,https://openai.com/policies/terms-of-use/
+07,预览板字形,Pillow 内置 Aileron Regular，仅光栅化预览,无字体文件,预览板中说明来源，无需安装字体,https://pillow.readthedocs.io/en/stable/reference/ImageFont.html#PIL.ImageFont.load_default
+08,FFmpeg、ffprobe,封装、编码及分析,视频复导自行安装 FFmpeg,软件本体不分发,https://ffmpeg.org/legal.html
+09,客户参考影片,仅学习镜头表现及复杂度,未复制或打包,相关权利不在本件中移交,Source_and_rights.md
+10,其他库存模型、贴图、HDRI、字体、肖像与第三方音乐,未使用,无,不适用,Source_and_rights.md

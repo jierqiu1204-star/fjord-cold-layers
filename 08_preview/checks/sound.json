@@ -1,0 +1,14 @@
+{
+  "Blender": {
+    "samples": 480000,
+    "peak": 0.809992,
+    "rms_dBFS": -17.74367,
+    "same_time_correlation": 1.0
+  },
+  "AAC": {
+    "samples": 480000,
+    "peak": 0.797363,
+    "rms_dBFS": -17.75369,
+    "same_time_correlation": 0.9999323
+  }
+}
